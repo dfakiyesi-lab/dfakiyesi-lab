@@ -53,7 +53,7 @@ Captured and analyzed network packets to identify potential Indicators of Compro
 
 ### 🧰 **4. Vulnerability Assessment (Nessus Essentials)**
 Performed vulnerability scanning and analysis, prioritizing high-risk findings using CVSS metrics. Documented a patch management and remediation workflow.  
-📁 [View Project →](#)
+📁 [View Project →](https://github.com/dfakiyesi-lab/VulnerabilityScanner)
 
 ---
 

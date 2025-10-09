@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Dami  
 
-🎯 **Aspiring SOC Analyst | Cybersecurity Enthusiast | Blue Team Focused**  
+🎯 **Aspiring SOC Analyst | Cybersecurity Enthusiast | Comptia CYSA+ Certified**  
 
 Welcome to my GitHub portfolio — a collection of practical cybersecurity projects and home lab configurations that showcase my skills in threat detection, vulnerability management, and incident response.  
 
@@ -41,7 +41,7 @@ A virtualized SOC environment built using VMware and VirtualBox for testing, mon
 
 ### ⚙️ **2. SIEM & Threat Detection (Splunk + Wazuh)**
 Configured a SIEM system to monitor network and host logs. Created custom correlation rules and dashboards for brute-force detection, suspicious PowerShell activity, and privilege escalation.  
-📁 [View Project →](#)
+📁 [View Project →](https://github.com/dfakiyesi-lab/PasswordManagementSystem.git)
 
 ---
 

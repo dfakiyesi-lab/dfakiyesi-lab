@@ -1,4 +1,4 @@
-# 🛡️ Oluwadamilola Fakiyesi – Cybersecurity Portfolio
+# Oluwadamilola Fakiyesi – Cybersecurity Portfolio 🛡️
 
 Welcome to my cybersecurity project portfolio.  
 Each project demonstrates hands-on experience in identifying, mitigating, and automating security solutions using industry tools and practices.
@@ -17,7 +17,7 @@ Each project demonstrates hands-on experience in identifying, mitigating, and au
 
 ---
 
-## About Me
+## About Me 😁
 
 I’m a cybersecurity enthusiast with hands-on experience in vulnerability management, SIEM operations, and cloud security.  
 Currently building real-world security labs to strengthen my technical expertise and practical knowledge.
@@ -73,11 +73,4 @@ Currently building real-world security labs to strengthen my technical expertise
 | Admin | Microsoft 365 Admin Center, Exchange Admin |
 | Ticketing Systems | EasyVista, ServiceNow, Jira |
 | Monitoring & Logs | Event Viewer, Sysmon, Sentinel Logs |
-</details>
-
-<details>
-  <summary><strong>Scripting & Automation (Beginner)</strong></summary>
-
-- PowerShell (User administration, basic automation)
-- Bash (System tasks & server configuration)
 </details>

@@ -81,10 +81,3 @@ Currently building real-world security labs to strengthen my technical expertise
 - PowerShell (User administration, basic automation)
 - Bash (System tasks & server configuration)
 </details>
-
----
-
-## Connect with Me
-
-- 🌐 [LinkedIn](https://www.linkedin.com/in/oluwadamilola-fakiyesi/)  
-- 📧 [Email](mailto:dfakiyesi@gmail.com)
